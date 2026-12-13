@@ -1,0 +1,173 @@
+Build a High-Converting Manufacturing Lead Generation Website
+Act as a senior UI/UX designer, conversion-focused marketing strategist, and full-stack developer.
+Build a modern, premium, professional landing page for an AI consulting company targeting manufacturing business owners, factory owners, plant managers, and operations directors in India.
+1. Website objective
+The main objective is to generate qualified manufacturing leads by offering a FREE downloadable resource:
+"Production Delay Prevention Checklist – 16 Practical Checks Every Manufacturing Owner Should Know"
+Visitors should be encouraged to download the checklist by submitting their contact details.
+The website should communicate how AI and automation can help manufacturing companies reduce production delays, improve operational efficiency, minimize machine downtime, and improve production planning.
+2. Brand identity
+Brand name: SMART MANUFACTURING AI
+Tagline: Transform Operations. Accelerate Growth.
+Brand personality:
+•	Professional
+•	Innovative
+•	Trustworthy
+•	Technology-driven
+•	Business-focused
+Color palette:
+•	Deep navy: #102A43
+•	Industrial blue: #176B87
+•	Teal: #10B8A6
+•	White: #FFFFFF
+•	Light grey: #F1F5F9
+•	Orange CTA: #F5A742
+Use clean typography, premium spacing, subtle animations, modern icons, and attractive industrial photography.
+3. Hero section
+Create a powerful hero section with a modern manufacturing factory background image.
+Main headline:
+"Are Production Delays Costing Your Manufacturing Business?"
+Supporting text:
+"Discover 16 practical checks to identify production bottlenecks, prevent unexpected downtime, improve material availability, and keep your manufacturing operations on schedule."
+Primary CTA button:
+"GET YOUR FREE CHECKLIST"
+Secondary CTA:
+"Explore AI Solutions"
+Display a visually attractive mockup of the Production Delay Prevention Checklist PDF on the right side.
+Add a small label:
+"FREE MANUFACTURING RESOURCE"
+4. Manufacturing challenges section
+Headline:
+"What's Slowing Down Your Production?"
+Create six visual cards:
+1.	Unexpected Machine Breakdown
+2.	Raw Material Shortages
+3.	Poor Production Planning
+4.	Quality Issues and Rework
+5.	Labour and Operator Availability
+6.	Delayed Dispatch and Delivery
+Each card should have a modern icon, a short description, and a subtle hover effect.
+5. Free checklist section
+Headline:
+"Get Your Free Production Delay Prevention Checklist"
+Description:
+"A practical checklist designed for manufacturing owners and plant managers to identify operational gaps before they become expensive production delays."
+Show the four checklist categories:
+•	Machine and Maintenance Readiness
+•	Material and Inventory Availability
+•	Production Planning and Flow
+•	Quality, People and Dispatch
+Highlight:
+•	16 practical checkpoints
+•	10-minute self-assessment
+•	Quick delay-risk score
+•	7-day improvement action plan
+CTA:
+"DOWNLOAD FREE CHECKLIST"
+6. Lead capture form
+Create a beautiful lead capture form with these fields:
+•	Full Name
+•	Company Name
+•	Business Email
+•	Mobile Number
+•	Job Designation
+•	Manufacturing Industry
+•	Biggest Production Challenge
+Dropdown industry options:
+•	Automotive
+•	Pharmaceuticals
+•	Food Processing
+•	Engineering
+•	Electronics
+•	Textiles
+•	Chemicals
+•	Other
+Submit button:
+"GET MY FREE CHECKLIST"
+Include a privacy consent checkbox and a short privacy statement.
+After successful submission:
+•	Display a thank-you message.
+•	Provide a download link to the checklist PDF.
+•	Send an automated email with the checklist attachment or download link.
+•	Save the lead details securely in a CRM or database.
+Do not create a fake working form. Connect it to a real backend before publishing.
+7. AI solutions section
+Headline:
+"Move from Production Problems to Smart Manufacturing"
+Show six AI solutions:
+1.	Predictive Maintenance – Identify potential machine failures earlier.
+2.	AI Quality Inspection – Detect product defects more consistently.
+3.	Smart Production Planning – Improve production scheduling and resource allocation.
+4.	Inventory Intelligence – Anticipate material shortages.
+5.	Production Analytics – Monitor KPIs and identify recurring bottlenecks.
+6.	Generative AI for Manufacturing – Make operational information easier to search and use.
+CTA:
+"DISCUSS YOUR MANUFACTURING CHALLENGE"
+8. How it works
+Create a simple five-step visual journey:
+1.	Download the free checklist.
+2.	Identify your production bottlenecks.
+3.	Discuss your operational challenges.
+4.	Explore suitable AI opportunities.
+5.	Start with a measurable pilot project.
+9. Why choose us section
+Headline:
+"Practical AI. Measurable Manufacturing Improvements."
+Highlight:
+•	Business-first AI consulting
+•	Manufacturing-focused solutions
+•	Data-driven decision-making
+•	Practical implementation approach
+•	Pilot-first strategy
+Do not invent customer testimonials, certifications, partnerships, or performance statistics.
+10. Final CTA section
+Use a premium dark navy background with industrial factory imagery.
+Headline:
+"Don't Let Preventable Production Delays Slow Your Growth."
+Supporting text:
+"Start with 16 practical checks. Discover where your manufacturing operations can improve."
+CTA:
+"DOWNLOAD YOUR FREE CHECKLIST"
+11. Footer
+Include:
+•	Company name and tagline
+•	Home
+•	AI Solutions
+•	Free Resources
+•	About Us
+•	Contact Us
+•	Privacy Policy
+•	LinkedIn
+•	Business email and phone placeholders
+12. Technical requirements
+Build using:
+•	React or Next.js
+•	TypeScript
+•	Tailwind CSS
+•	Responsive design
+•	Supabase or another secure backend for lead storage
+•	Email integration for checklist delivery
+•	CRM integration if available
+Include:
+•	Mobile-first design
+•	SEO-friendly headings and metadata
+•	Fast page loading
+•	Form validation
+•	Spam protection
+•	Accessibility
+•	Google Analytics or equivalent conversion tracking
+13. Design direction
+The website must look like a premium B2B manufacturing technology company, not a generic template.
+Use:
+•	High-quality manufacturing and industrial photography
+•	Modern dashboard-style visual elements
+•	Subtle scroll animations
+•	Clean cards with rounded corners
+•	Professional typography
+•	Strong CTA buttons
+•	Clear visual hierarchy
+•	Plenty of white space
+Make the free checklist the main conversion goal.
+Build the complete responsive landing page with polished desktop and mobile layouts. Use placeholder company contact details that can be edited later. Do not invent business credentials or customer results.
+
+
